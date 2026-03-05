@@ -67,16 +67,12 @@ function obtenerDiaSemana(numero) {
 
 // Test 5:
 function esAnioBisiesto(anio) {
-	if (anio % 400 === 0) {
-		return true;
-	}
+
 	if (anio % 100 === 0) {
-		return false;
+		return anio % 400 === 0;
 	}
-	if (anio % 4 === 0) {
-		return true;
-	}
-	return false;
+
+	return anio % 4 === 0;
 }
 
 // ██████  OPERADORES LÓGICOS Y MATEMÁTICOS ████████████████████████
