@@ -79,24 +79,19 @@ function esAnioBisiesto(anio) {
 
 // Test 6:
 function validarContraseña(password) {
-	const tieneAlMenos8 = password.length >= 8;
-	const tieneMayuscula = /[A-Z]/.test(password);
-	const tieneNumero = /[0-9]/.test(password);
-	return tieneAlMenos8 && tieneMayuscula && tieneNumero;
+	if (password.length < 8) return false;
+	if (!/[A-Z]/.test(password)) return false;
+	if (!/[0-9]/.test(password)) return false;
+	return true;
 }
 
 // Test 7:
 function calcularIMC(peso, altura) {
 	const imc = peso / (altura * altura);
-	if (imc < 18.5) {
-		return "Bajo peso";
-	} else if (imc < 25) {
-		return "Peso normal";
-	} else if (imc < 30) {
-		return "Sobrepeso";
-	} else {
-		return "Obesidad";
-	}
+	if (imc < 18.5) return "Bajo peso";
+	if (imc < 25) return "Peso normal";
+	if (imc < 30) return "Sobrepeso";
+	return "Obesidad";
 }
 
 // Test 8:
